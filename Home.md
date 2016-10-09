@@ -26,7 +26,7 @@
 【加群提示】【/加群提示】
 【软件标题】LOLHunter - 亨特儿 v1.2.0【/软件标题】
 【MD5】【/MD5】
-【群验证】【/群验证】
+【群验证】11|【/群验证】
 【TabTitle1】【/TabTitle1】
 【TabTitle2】【/TabTitle2】
 【TabTitle3】【/TabTitle3】
