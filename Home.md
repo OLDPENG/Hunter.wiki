@@ -26,8 +26,8 @@
 【加群提示】【/加群提示】
 【软件标题】【/软件标题】
 【MD5】【/MD5】
-【TabTitle1】1【/TabTitle1】
-【TabTitle2】2【/TabTitle2】
+【TabTitle1】【/TabTitle1】
+【TabTitle2】【/TabTitle2】
 【TabTitle3】【/TabTitle3】
 【TabTitle4】【/TabTitle4】
 【TabTitle5】【/TabTitle5】
