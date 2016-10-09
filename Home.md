@@ -25,7 +25,7 @@
 【加群链接】【/加群链接】
 【加群提示】【/加群提示】
 【软件标题】【/软件标题】
-【MD5】【/MD5】
+【MD5】28dec6f90232e2dae756d4394e23ab3f【/MD5】
 【群验证】【/群验证】
 【TabTitle1】【/TabTitle1】
 【TabTitle2】【/TabTitle2】
