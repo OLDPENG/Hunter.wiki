@@ -25,7 +25,7 @@
 【加群链接】shang.qq.com/wpa/qunwpa?idkey=05a37c9605e252fc8eee9a7ac1243ed7e5a6d638432bf09c99616a72deee5b23【/加群链接】
 【加群提示】LOLHex - S6结束禁入群 53568333【/加群提示】
 【软件标题】LOLHunter - 亨特儿 v1.2.2【/软件标题】
-【MD5】【/MD5】
+【MD5】d265c89e83c54cd291625cac9fd1a0ba【/MD5】
 【群验证】53568333|【/群验证】
 【TabTitle1】【/TabTitle1】
 【TabTitle2】【/TabTitle2】
